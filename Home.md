@@ -1,1 +1,1 @@
-Welcome to the stormrider wiki!
+ [[Хотелки|Хотелки]] 
